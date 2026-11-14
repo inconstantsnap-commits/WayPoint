@@ -1,8 +1,8 @@
 # WayPoint — Funding & Company Plan
 
-Commissioned by Zachary Furr, 2026-11-14. Status: **research in progress** — this folder is the
-home for two workstreams. Nothing in here is an application, a filing, or a commitment; it is
-checked planning material.
+Commissioned by Zachary Furr, 2026-11-14. Status: **deliverables complete (2026-11-14)** —
+`grants-50.md`, `company-plan-3yr.md`, and `competitions.md` are written and in this folder.
+Nothing in here is an application, a filing, or a commitment; it is checked planning material.
 
 ## Workstream 1 — Small proof-of-concept grants & programs (target: 50)
 
